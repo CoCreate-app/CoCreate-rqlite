@@ -1,3 +1,19 @@
+# [3.0.0](https://github.com/CoCreateJS/rqlite/compare/v2.0.2...v3.0.0) (2026-12-04)
+
+
+* feat!: use camelCase identity fields ([bef8705](https://github.com/CoCreateJS/rqlite/commit/bef87055317e9a3a75444eaa571f82865749387b))
+
+
+### Bug Fixes
+
+* standardize execute database payloads ([043ad6d](https://github.com/CoCreateJS/rqlite/commit/043ad6d9c5802de6c4a36715ee15f5fef2129428))
+* update server dependencies and database behavior ([432d196](https://github.com/CoCreateJS/rqlite/commit/432d19604c34a38e0ca2ec17bb7adac6cbf130f4))
+
+
+### BREAKING CHANGES
+
+* Replace organization_id and user_id contracts with organizationId and userId.
+
 ## [2.0.2](https://github.com/CoCreateJS/rqlite/compare/v2.0.1...v2.0.2) (2026-11-07)
 
 
